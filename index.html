@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seandee Calderon - Personal Webpage</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <img src="portrait.jpg" alt="Seandee Calderon" class="portrait">
+        
+        <h1>Seandee Calderon</h1>
+        
+        <section class="bio">
+            <h2>About Me</h2>
+            <p>Mother and Grandmother who enjoys crafting.</p>
+        </section>
+        
+        <section class="education">
+            <h2>Education</h2>
+            <ul>
+                <li><strong>Associate of Arts in Deaf Studies</strong></li>
+                <li><strong>Associate of Arts in Business Management</strong></li>
+            </ul>
+        </section>
+        
+        <section class="experience">
+            <h2>Work Experience</h2>
+            <ul>
+                <li><strong>International Logistics</strong>
+                    <p>Experience in supply chain operations, distribution management, and container optimization.</p>
+                </li>
+            </ul>
+        </section>
+        
+        <section class="interests">
+            <h2>Career Interests</h2>
+            <p>To have an at-home business.</p>
+        </section>
+        
+	<section class="courses">
+            <h2>Current Courses</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Course Name</th>
+                        <th>Section #</th>
+                        <th>No. of Credits</th>
+                        <th>Days of Class Meeting</th>
+                        <th>Instructor</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>COM5443 - Rhetoric of Business</td>
+                        <td>11936</td>
+                        <td>3</td>
+                        <td>Online</td>
+                        <td>Bernardo Attias</td>
+                    </tr>
+                    <tr>
+                        <td>DEAF404 - Issues in Deaf Communication</td>
+                        <td>15874</td>
+                        <td>3</td>
+                        <td>MoWe 10:00AM-11:15AM</td>
+                        <td>William Garrow</td>
+                    </tr>
+                    <tr>
+                        <td>DEAF485 - Issues in American Sign Language</td>
+                        <td>15780</td>
+                        <td>3</td>
+                        <td>MoWe 11:30AM-12:45PM</td>
+                        <td>Casey Thornton</td>
+                    </tr>
+                    <tr>
+                        <td>IS312 - Sys & Tech for Managers</td>
+                        <td>13495</td>
+                        <td>3</td>
+                        <td>MoWe 01:00PM-02:15PM</td>
+                        <td>Mahdi Mirdamadi Najafabadi</td>
+                    </tr>
+                    <tr>
+                        <td>MGT360 - Management & Organizational Behavior</td>
+                        <td>21005</td>
+                        <td>3</td>
+                        <td>Online</td>
+                        <td>Deone Zell</td>
+                    </tr>
+                    <tr>
+                        <td>MKT304 - Principles of Marketing</td>
+                        <td>21421</td>
+                        <td>3</td>
+                        <td>Online</td>
+                        <td>Violet Christopher</td>
+                    </tr>
+                    <tr>
+                        <td>BSIS308-04 - Decision Analysis for Business</td>
+                        <td>TBD</td>
+                        <td>3</td>
+                        <td>Online</td>
+                        <td>Dr. Arash Negahban</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+    // Add a simple greeting based on time of day
+    const hour = new Date().getHours();
+    let greeting;
+    
+    if (hour < 12) {
+        greeting = "Good morning!";
+    } else if (hour < 18) {
+        greeting = "Good afternoon!";
+    } else {
+        greeting = "Good evening!";
+    }
+    
+    const h1 = document.querySelector('h1');
+    h1.textContent += " - " + greeting;
+</script>
+</body>
+</html>
